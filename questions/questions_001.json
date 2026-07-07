@@ -1,0 +1,386 @@
+[
+ {
+  "question": "??",
+  "answer": "温柔",
+  "definition": "性情和善体贴，说话轻声细语",
+  "pinyin": "wen1 rou2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "骄傲",
+  "definition": "自以为了不起，看不起别人",
+  "pinyin": "jiao1 ao4",
+  "hint": [
+   "常和'自满'手拉手",
+   "孔雀开屏时最像这个样子"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "犹豫",
+  "definition": "拿不定主意，迟迟不能决定",
+  "pinyin": "you2 yu4",
+  "hint": [
+   "选择困难症患者的口头禅"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "狼狈",
+  "definition": "处境困窘、难堪，进退两难的样子",
+  "pinyin": "lang2 bei4",
+  "hint": [
+   "两个字都是反犬旁",
+   "据说这两种动物总是结伴作恶"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "谦虚",
+  "definition": "不自满，肯听取别人意见",
+  "pinyin": "qian1 xu1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "勇敢",
+  "definition": "不怕困难和危险，有胆量",
+  "pinyin": "yong3 gan3",
+  "hint": [
+   "打怪兽的英雄必备属性"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "诚实",
+  "definition": "说真话，不欺骗，言行一致",
+  "pinyin": "cheng2 shi2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "善良",
+  "definition": "心地纯正，对人友好没有恶意",
+  "pinyin": "shan4 liang2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "聪明",
+  "definition": "脑子灵活，反应快，学东西快",
+  "pinyin": "cong1 ming2",
+  "hint": [
+   "'耳''目'俱全，学啥都快"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "慷慨",
+  "definition": "大方，愿意拿出财物帮助别人",
+  "pinyin": "kang1 kai3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "勤劳",
+  "definition": "肯下功夫做事，不偷懒",
+  "pinyin": "qin2 lao2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "懒惰",
+  "definition": "不爱做事，怕出力气",
+  "pinyin": "lan3 duo4",
+  "hint": [
+   "和'勤快'唱反调"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "活泼",
+  "definition": "生动自然，不呆板，充满生气",
+  "pinyin": "huo2 po1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "幽默",
+  "definition": "言谈风趣可笑，又有智慧",
+  "pinyin": "you1 mo4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "严肃",
+  "definition": "神情庄重，不随便、不开玩笑",
+  "pinyin": "yan2 su4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "冷静",
+  "definition": "遇事沉着，头脑清醒不慌乱",
+  "pinyin": "leng3 jing4",
+  "hint": [
+   "遇到火烧眉毛也要保持镇定"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "固执",
+  "definition": "坚持己见，不肯改变想法",
+  "pinyin": "gu4 zhi2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "热情",
+  "definition": "待人诚恳，充满温暖的心意",
+  "pinyin": "re4 qing2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "幸福",
+  "definition": "生活美满，心里感到甜蜜",
+  "pinyin": "xing4 fu2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "悲伤",
+  "definition": "心里难过，充满哀痛",
+  "pinyin": "bei1 shang1",
+  "hint": [
+   "眼泪的好朋友"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "愤怒",
+  "definition": "非常生气，火冒三丈",
+  "pinyin": "fen4 nu4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "惊讶",
+  "definition": "感到十分意外，张大了嘴巴",
+  "pinyin": "jing1 ya4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "好奇",
+  "definition": "对新鲜事物感兴趣，想弄清楚",
+  "pinyin": "hao4 qi2",
+  "hint": [
+   "猫咪最有的一种心情"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "紧张",
+  "definition": "精神高度集中，或情绪放松不下来",
+  "pinyin": "jin3 zhang1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "兴奋",
+  "definition": "情绪高涨，激动得睡不着",
+  "pinyin": "xing1 fen4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "委屈",
+  "definition": "受了冤枉或不公平待遇，心里难受",
+  "pinyin": "wei3 qu1",
+  "hint": [
+   "受了冤枉又说不出，眼圈发红"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "孤独",
+  "definition": "只有自己一个人，冷清又寂寞",
+  "pinyin": "gu1 du2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "后悔",
+  "definition": "事情做错了才懊恼，觉得当初不该那样",
+  "pinyin": "hou4 hui3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "满足",
+  "definition": "感到够了，心里踏实不再奢求",
+  "pinyin": "man3 zu2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "期待",
+  "definition": "盼望着某件好事早点到来",
+  "pinyin": "qi1 dai4",
+  "hint": [
+   "等着拆礼物时的心情"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "渴望",
+  "definition": "非常迫切地盼着能得到",
+  "pinyin": "ke3 wang4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "失望",
+  "definition": "盼的事落了空，心里凉了一截",
+  "pinyin": "shi1 wang4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "恐惧",
+  "definition": "极度害怕，心里发慌",
+  "pinyin": "kong3 ju4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "清澈",
+  "definition": "水很干净，一眼能看到底",
+  "pinyin": "qing1 che4",
+  "hint": [
+   "形容溪水或眼睛，透亮见底"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "灿烂",
+  "definition": "光彩鲜明耀眼，非常明亮",
+  "pinyin": "can4 lan4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "辽阔",
+  "definition": "土地或水面非常宽广，望不到边",
+  "pinyin": "liao2 kuo4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "茂盛",
+  "definition": "植物长得多而繁密，生机旺",
+  "pinyin": "mao4 sheng4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "宁静",
+  "definition": "环境安稳平和，没有喧闹",
+  "pinyin": "ning2 jing4",
+  "hint": [
+   "深夜的图书馆就是这种感觉"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "悬崖",
+  "definition": "高而陡、像刀削过的山壁边缘",
+  "pinyin": "xuan2 ya2",
+  "hint": [
+   "勒马要趁早的地方"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "陡峭",
+  "definition": "山势坡度很大，近乎直立",
+  "pinyin": "dou3 qiao4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "精致",
+  "definition": "做工细巧，样子好看",
+  "pinyin": "jing1 zhi4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "粗糙",
+  "definition": "表面不光滑，做得不细",
+  "pinyin": "cu1 cao1",
+  "hint": [
+   "摸上去拉手，和'光滑'反着来"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "拥挤",
+  "definition": "人或物塞在一起，空间不够",
+  "pinyin": "yong1 ji3",
+  "hint": []
+ },
+ {
+  "question": "晶莹??",
+  "answer": "剔透",
+  "definition": "形容物品光泽漂亮，连光线都能穿过",
+  "pinyin": "ti1 tou4",
+  "hint": []
+ },
+ {
+  "question": "兴高??",
+  "answer": "采烈",
+  "definition": "形容非常高兴、情绪热闹欢腾的样子",
+  "pinyin": "cai3 lie4",
+  "hint": []
+ },
+ {
+  "question": "全神??",
+  "answer": "贯注",
+  "definition": "全部精力集中在一件事上",
+  "pinyin": "guan4 zhu4",
+  "hint": []
+ },
+ {
+  "question": "小心??",
+  "answer": "翼翼",
+  "definition": "举动十分谨慎，一点不敢大意",
+  "pinyin": "yi4 yi4",
+  "hint": [
+   "两个字一模一样，像小鸟的翅膀"
+  ]
+ },
+ {
+  "question": "迫不??",
+  "answer": "及待",
+  "definition": "急得一刻也等不了",
+  "pinyin": "ji2 dai4",
+  "hint": []
+ },
+ {
+  "question": "目不??",
+  "answer": "转睛",
+  "definition": "眼珠不动，看得入迷",
+  "pinyin": "zhuan3 jing1",
+  "hint": []
+ },
+ {
+  "question": "五颜??",
+  "answer": "六色",
+  "definition": "花花绿绿，种类繁多",
+  "pinyin": "liu4 se4",
+  "hint": []
+ }
+]

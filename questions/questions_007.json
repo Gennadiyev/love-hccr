@@ -1,0 +1,404 @@
+[
+ {
+  "question": "??",
+  "answer": "香甜",
+  "definition": "闻着扑鼻、带着糖味，很好吃",
+  "pinyin": "xiang1 tian2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "酸涩",
+  "definition": "既发倒牙又麻口，滋味不舒服",
+  "pinyin": "suan1 se4",
+  "hint": [
+   "吃到没熟的柿子的感觉"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "苦涩",
+  "definition": "又像黄连又麻口，滋味难受",
+  "pinyin": "ku3 se4",
+  "hint": [
+   "咬到药片时的味道"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "鲜嫩",
+  "definition": "新采下来又柔软，吃起来水灵",
+  "pinyin": "xian1 nen4",
+  "hint": [
+   "形容刚摘的青菜"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "松脆",
+  "definition": "咬下去发出清响、不硬的口感",
+  "pinyin": "song1 cui4",
+  "hint": [
+   "形容刚炸好的薯片"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "浓郁",
+  "definition": "气味或味道很重，散发得强烈",
+  "pinyin": "nong2 yu4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "清淡",
+  "definition": "味道不浓不腻，很爽口",
+  "pinyin": "qing1 dan4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "油腻",
+  "definition": "含脂太多，吃着发黏不清爽",
+  "pinyin": "you2 ni4",
+  "hint": [
+   "形容一大碗红烧肥肉"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "美味",
+  "definition": "十分好吃、令人回想的可口饭菜",
+  "pinyin": "mei3 wei4",
+  "hint": [
+   "妈妈拿手菜可以这么形容"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "饥饿",
+  "definition": "肚子空空，很想吃东西",
+  "pinyin": "ji1 e4",
+  "hint": [
+   "咕咕叫时身体的感觉"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "口渴",
+  "definition": "嗓子发干，很想喝水",
+  "pinyin": "kou3 ke3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "饱满",
+  "definition": "充实鼓胀，一点不空瘪",
+  "pinyin": "bao3 man3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "疲倦",
+  "definition": "身体劳累，很想休息",
+  "pinyin": "pi2 juan4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "困乏",
+  "definition": "又累又想睡，提不起精神",
+  "pinyin": "kun4 fa2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "舒适",
+  "definition": "身心自在，感觉很惬意",
+  "pinyin": "shu1 shi4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "难受",
+  "definition": "身体或心里不舒服",
+  "pinyin": "nan2 shou4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "健康",
+  "definition": "身体强壮，没有毛病",
+  "pinyin": "jian4 kang1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "虚弱",
+  "definition": "身体没力气，很不结实",
+  "pinyin": "xu1 ruo4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "咳嗽",
+  "definition": "喉咙受刺激，冲出气发出声响",
+  "pinyin": "ke2 sou5",
+  "hint": [
+   "感冒时嗓子忍不住做的事"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "喷嚏",
+  "definition": "鼻子发痒时突然向外冲气的动作",
+  "pinyin": "pen1 ti4",
+  "hint": [
+   "闻到胡椒粉容易打的那个"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "呼吸",
+  "definition": "肺部把空气纳进又送出的动作",
+  "pinyin": "hu1 xi1",
+  "hint": [
+   "活着的人每时每刻都在做"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "眉毛",
+  "definition": "长在眼睛上方那一道弯弯的须",
+  "pinyin": "mei2 mao2",
+  "hint": [
+   "生气时会皱在一起的那两道"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "睫毛",
+  "definition": "长在眼皮边缘、又细又密的一排须",
+  "pinyin": "jie2 mao2",
+  "hint": [
+   "眨眼时上下会碰到的那圈"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "嘴唇",
+  "definition": "口的边缘、上下两片红润的肉",
+  "pinyin": "zui3 chun2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "牙齿",
+  "definition": "口腔里用来咬碎食物的硬骨",
+  "pinyin": "ya2 chi3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "喉咙",
+  "definition": "咽东西、发声音经过的通道",
+  "pinyin": "hou2 long2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "手臂",
+  "definition": "肩膀到腕子之间的部分",
+  "pinyin": "shou3 bi4",
+  "hint": [
+   "拎书包、抱东西都靠它"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "手掌",
+  "definition": "五指下方那一片平的部位",
+  "pinyin": "shou3 zhang3",
+  "hint": [
+   "拍出啪啪声时两片相碰的地方"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "膝盖",
+  "definition": "大腿和小腿相接、能弯的部位",
+  "pinyin": "xi1 gai4",
+  "hint": [
+   "跌倒时最容易擦破的地方"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "手腕",
+  "definition": "人戴表的部位，在前臂末端",
+  "pinyin": "shou3 wan4",
+  "hint": [
+   "也用来比喻处事的本领"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "肚脐",
+  "definition": "腹部中间的那个小凹坑",
+  "pinyin": "du4 qi2",
+  "hint": [
+   "每个人身体正中的小窝"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "皱纹",
+  "definition": "皮肤松弛后留下的一道道细线",
+  "pinyin": "zhou4 wen2",
+  "hint": [
+   "年纪大了脸上会多的线条"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "汗水",
+  "definition": "热或累时皮肤渗出的咸液体",
+  "pinyin": "han4 shui3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "睡眠",
+  "definition": "闭眼休息、失去清醒的状态",
+  "pinyin": "shui4 mian2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "梳妆",
+  "definition": "理顺头发、打扮容貌",
+  "pinyin": "shu1 zhuang1",
+  "hint": [
+   "镜子前收拾自己的样子"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "洗澡",
+  "definition": "用水清洁全身",
+  "pinyin": "xi3 zao3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "打扮",
+  "definition": "把外表收拾得整齐好看",
+  "pinyin": "da3 ban4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "散步",
+  "definition": "随意慢慢地走，活动身子",
+  "pinyin": "san4 bu4",
+  "hint": [
+   "晚饭后消食常做的事"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "锻炼",
+  "definition": "通过运动使身体更强壮",
+  "pinyin": "duan4 lian4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "午睡",
+  "definition": "吃过晌饭后小憩一会儿",
+  "pinyin": "wu3 shui4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "拥被",
+  "definition": "把盖的东西裹在身上取暖",
+  "pinyin": "yong1 bei4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "洗漱",
+  "definition": "冲脸、刷牙等清洁活动",
+  "pinyin": "xi3 shu4",
+  "hint": [
+   "每天早晨起床第一件事"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "厨艺",
+  "definition": "做饭做菜的本领",
+  "pinyin": "chu2 yi4",
+  "hint": [
+   "夸人饭做得好吃时会提到"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "品尝",
+  "definition": "细细地吃或喝，辨别滋味",
+  "pinyin": "pin3 chang2",
+  "hint": []
+ },
+ {
+  "question": "狼吞??",
+  "answer": "虎咽",
+  "definition": "形容吃东西又猛又急",
+  "pinyin": "hu3 yan4",
+  "hint": [
+   "和'狼吞'搭配"
+  ]
+ },
+ {
+  "question": "细嚼??",
+  "answer": "慢咽",
+  "definition": "形容吃东西又细又不急，充分咀嚼",
+  "pinyin": "man4 yan4",
+  "hint": [
+   "和'细嚼'搭配"
+  ]
+ },
+ {
+  "question": "垂涎??",
+  "answer": "三尺",
+  "definition": "形容非常馋、十分想吃",
+  "pinyin": "san1 chi3",
+  "hint": [
+   "口水都快流出来那么长"
+  ]
+ },
+ {
+  "question": "津津??",
+  "answer": "乐道",
+  "definition": "形容很有兴趣地谈论某事",
+  "pinyin": "le4 dao4",
+  "hint": []
+ },
+ {
+  "question": "红光??",
+  "answer": "满面",
+  "definition": "形容脸色红润、精神很好",
+  "pinyin": "man3 mian4",
+  "hint": []
+ },
+ {
+  "question": "神清??",
+  "answer": "气爽",
+  "definition": "形容精神清朗、心情舒畅",
+  "pinyin": "qi4 shuang3",
+  "hint": [
+   "和'神清'搭配"
+  ]
+ }
+]

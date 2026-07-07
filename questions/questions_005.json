@@ -1,0 +1,400 @@
+[
+ {
+  "question": "??",
+  "answer": "彩虹",
+  "definition": "雨后天空出现的七色弧形光带",
+  "pinyin": "cai3 hong2",
+  "hint": [
+   "赤橙黄绿青蓝紫，挂在天边"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "露珠",
+  "definition": "清晨草叶上凝结的小水滴",
+  "pinyin": "lu4 zhu1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "冰雹",
+  "definition": "从云里落下的小硬块",
+  "pinyin": "bing1 bao2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "闪电",
+  "definition": "雷雨时天空划过的亮光",
+  "pinyin": "shan3 dian4",
+  "hint": [
+   "打雷前先看到的那道光"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "薄雾",
+  "definition": "清晨飘在半空、稀淡的水汽",
+  "pinyin": "bo2 wu4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "潮汐",
+  "definition": "海水受月亮影响定时的涨落",
+  "pinyin": "chao2 xi1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "旋转",
+  "definition": "物体围着一个点或一根轴打圈",
+  "pinyin": "xuan2 zhuan4",
+  "hint": [
+   "陀螺最擅长做的事"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "山峦",
+  "definition": "连绵起伏的群峰",
+  "pinyin": "shan1 luan2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "峡谷",
+  "definition": "两山之间狭长而深的地方",
+  "pinyin": "xia2 gu3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "沙漠",
+  "definition": "遍地黄土、少雨缺水的广大地带",
+  "pinyin": "sha1 mo4",
+  "hint": [
+   "骆驼生活的地方"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "草原",
+  "definition": "长满青绿牧场、一望无际的平坦大地",
+  "pinyin": "cao3 yuan2",
+  "hint": [
+   "牛羊成群、风吹见牛羊的地方"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "森林",
+  "definition": "大片密集生长的树木",
+  "pinyin": "sen1 lin2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "岛屿",
+  "definition": "四面环水、露出海面的陆地",
+  "pinyin": "dao3 yu3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "瀑布",
+  "definition": "从高处倾泻而下的水流",
+  "pinyin": "pu4 bu4",
+  "hint": [
+   "飞流直下三千尺说的就是它"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "溪流",
+  "definition": "山间细小的活水",
+  "pinyin": "xi1 liu2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "泥泞",
+  "definition": "路上又湿又烂，全是稀软的烂土",
+  "pinyin": "ni2 ning4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "尘埃",
+  "definition": "空气里飘的细小灰土",
+  "pinyin": "chen2 ai1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "蜡烛",
+  "definition": "点燃后能照明的柱状物，生日蛋糕上常插",
+  "pinyin": "la4 zhu2",
+  "hint": [
+   "吹灭它之前要先许愿"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "烛光",
+  "definition": "蜡制照明物燃烧时发出的亮儿",
+  "pinyin": "zhu2 guang1",
+  "hint": [
+   "生日蛋糕上一吹就灭的那点亮"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "灯笼",
+  "definition": "用纸或纱糊成、里面点火的照明物",
+  "pinyin": "deng1 long2",
+  "hint": [
+   "过年时红彤彤挂在门口"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "钥匙",
+  "definition": "用来开锁的小工具",
+  "pinyin": "yao4 shi5",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "抽屉",
+  "definition": "桌柜上能拉出推进的盛物格",
+  "pinyin": "chou1 ti5",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "窗帘",
+  "definition": "挂在玻璃格子上遮光挡视线的布",
+  "pinyin": "chuang1 lian2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "枕头",
+  "definition": "睡觉时垫在脑袋下的软物",
+  "pinyin": "zhen3 tou5",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "扫帚",
+  "definition": "用来清理地面尘土的工具",
+  "pinyin": "sao4 zhou5",
+  "hint": [
+   "女巫骑着飞的那个东西"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "篮子",
+  "definition": "用竹条编成、盛东西的容器",
+  "pinyin": "lan2 zi5",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "雨伞",
+  "definition": "下水的天气里撑开挡在头顶的用具",
+  "pinyin": "yu3 san3",
+  "hint": [
+   "天上掉水时把它撑开"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "橡皮",
+  "definition": "用来擦掉铅笔字迹的文具",
+  "pinyin": "xiang4 pi2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "尺子",
+  "definition": "画直线、量长短的文具",
+  "pinyin": "chi3 zi5",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "剪刀",
+  "definition": "两片刃合起来裁纸、开布的工具",
+  "pinyin": "jian3 dao1",
+  "hint": [
+   "石头布游戏里出的那个手势"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "镜子",
+  "definition": "能照出人影的光滑器物",
+  "pinyin": "jing4 zi5",
+  "hint": [
+   "白雪公主故事里会说话的那个"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "锅铲",
+  "definition": "炒菜时翻动食物的厨具",
+  "pinyin": "guo1 chan3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "筷子",
+  "definition": "吃饭时夹菜用的两根细棍",
+  "pinyin": "kuai4 zi5",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "毛毯",
+  "definition": "铺盖用的厚绒织物",
+  "pinyin": "mao2 tan3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "帐篷",
+  "definition": "野外临时搭起遮风挡雨的布屋",
+  "pinyin": "zhang4 peng5",
+  "hint": [
+   "露营时晚上睡在里面"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "栅栏",
+  "definition": "用木条或铁条围成的挡拦物",
+  "pinyin": "zha4 lan5",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "秋千",
+  "definition": "拴在架上、能来回摆荡的玩具",
+  "pinyin": "qiu1 qian1",
+  "hint": [
+   "公园里荡来荡去的那个"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "陀螺",
+  "definition": "用鞭子抽或绳子绕、能旋转的玩具",
+  "pinyin": "tuo2 luo2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "气球",
+  "definition": "吹起来会飘的彩色橡胶玩具，一戳就爆",
+  "pinyin": "qi4 qiu2",
+  "hint": [
+   "生日聚会上五颜六色地飘着"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "化石",
+  "definition": "古代生物遗体埋在地层中变成的坚硬东西",
+  "pinyin": "hua4 shi2",
+  "hint": [
+   "恐龙留给我们的证据"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "珊瑚",
+  "definition": "海底虫子分泌堆成的枝状硬物",
+  "pinyin": "shan1 hu2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "贝壳",
+  "definition": "海边捡到的软体动物硬外皮",
+  "pinyin": "bei4 ke2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "宝石",
+  "definition": "经过琢磨的、珍贵美丽的矿物",
+  "pinyin": "bao3 shi2",
+  "hint": [
+   "戒指上闪闪发光的部分"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "琉璃",
+  "definition": "一种色泽晶莹、半透明的有色料器",
+  "pinyin": "liu2 li2",
+  "hint": [
+   "古时候宫殿屋顶闪着光的瓦"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "缆绳",
+  "definition": "系船或拉重物用的粗大索子",
+  "pinyin": "lan3 sheng2",
+  "hint": []
+ },
+ {
+  "question": "窗明??",
+  "answer": "几净",
+  "definition": "形容屋子干爽明亮、收拾得很整齐",
+  "pinyin": "ji1 jing4",
+  "hint": [
+   "和'窗明'连在一起"
+  ]
+ },
+ {
+  "question": "五光??",
+  "answer": "十色",
+  "definition": "形容花样繁多、五彩缤纷",
+  "pinyin": "shi2 se4",
+  "hint": [
+   "和'五光'凑成一对"
+  ]
+ },
+ {
+  "question": "山清??",
+  "answer": "水秀",
+  "definition": "形容山河景致清丽优美",
+  "pinyin": "shui3 xiu4",
+  "hint": [
+   "和'山清'连在一起"
+  ]
+ },
+ {
+  "question": "云雾??",
+  "answer": "环绕",
+  "definition": "围着转动，或围在四周",
+  "pinyin": "huan2 rao4",
+  "hint": [
+   "月亮对地球做的事"
+  ]
+ },
+ {
+  "question": "冰天??",
+  "answer": "雪地",
+  "definition": "形容天寒冷冻、四处银白的景象",
+  "pinyin": "xue3 di4",
+  "hint": [
+   "和'冰天'连在一起"
+  ]
+ }
+]

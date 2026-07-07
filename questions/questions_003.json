@@ -1,0 +1,374 @@
+[
+ {
+  "question": "??",
+  "answer": "美丽",
+  "definition": "样子好看，让人喜爱",
+  "pinyin": "mei3 li4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "漂亮",
+  "definition": "外表好看，招人喜欢",
+  "pinyin": "piao4 liang4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "丑陋",
+  "definition": "相貌难看，不好看",
+  "pinyin": "chou3 lou4",
+  "hint": [
+   "和'俊俏'唱反调"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "娇艳",
+  "definition": "花朵鲜嫩好看，颜色明亮",
+  "pinyin": "jiao1 yan4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "朴素",
+  "definition": "不加装饰，简单而不华丽",
+  "pinyin": "pu3 su4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "华丽",
+  "definition": "又美又气派，装饰讲究",
+  "pinyin": "hua2 li4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "整洁",
+  "definition": "干净又有条理，不乱不脏",
+  "pinyin": "zheng3 jie2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "肮脏",
+  "definition": "很污秽，有泥垢不干净",
+  "pinyin": "ang1 zang1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "崭新",
+  "definition": "刚做好的，一点没用过的样子",
+  "pinyin": "zhan3 xin1",
+  "hint": [
+   "形容刚拆封的球鞋"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "陈旧",
+  "definition": "用了很久，样子老了",
+  "pinyin": "chen2 jiu4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "宽敞",
+  "definition": "空间开阔，一点不挤",
+  "pinyin": "kuan1 chang3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "狭窄",
+  "definition": "空间很小很挤，宽度不够",
+  "pinyin": "xia2 zhai3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "遥远",
+  "definition": "距离很长，隔得非常开",
+  "pinyin": "yao2 yuan3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "附近",
+  "definition": "离得很紧的周围一带",
+  "pinyin": "fu4 jin4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "笔直",
+  "definition": "一点不弯，像尺子画的线一样",
+  "pinyin": "bi3 zhi2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "弯曲",
+  "definition": "不直，拐来拐去的",
+  "pinyin": "wan1 qu1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "潮湿",
+  "definition": "含水分多，摸着黏糊糊的",
+  "pinyin": "chao2 shi1",
+  "hint": [
+   "梅雨季墙壁摸上去的感觉"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "干燥",
+  "definition": "缺少水分，很枯很涩",
+  "pinyin": "gan1 zao4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "炎热",
+  "definition": "天气很烫，气温高得难受",
+  "pinyin": "yan2 re4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "寒冷",
+  "definition": "温度很低，冻得人发抖",
+  "pinyin": "han2 leng3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "凉爽",
+  "definition": "有点冷又很舒服的感觉",
+  "pinyin": "liang2 shuang3",
+  "hint": [
+   "秋风吹在身上的感觉"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "闷热",
+  "definition": "又湿又烫，喘不过气",
+  "pinyin": "men1 re4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "明亮",
+  "definition": "光线充足，看得很清楚",
+  "pinyin": "ming2 liang4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "昏暗",
+  "definition": "光线不足，看不太清",
+  "pinyin": "hun1 an4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "喧闹",
+  "definition": "声音又多又乱，很吵",
+  "pinyin": "xuan1 nao4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "寂静",
+  "definition": "一点声音都没有，很安宁",
+  "pinyin": "ji4 jing4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "响亮",
+  "definition": "声音又大又清脆，传得远",
+  "pinyin": "xiang3 liang4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "沉重",
+  "definition": "分量很大，压得慌",
+  "pinyin": "chen2 zhong4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "轻巧",
+  "definition": "分量小又灵便，不费力",
+  "pinyin": "qing1 qiao3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "坚硬",
+  "definition": "质地很结实，不容易压弯或压碎",
+  "pinyin": "jian1 ying4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "柔软",
+  "definition": "又绵又有弹性，摸着舒服",
+  "pinyin": "rou2 ruan3",
+  "hint": [
+   "形容棉花糖的手感"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "锋利",
+  "definition": "刀刃很快，很容易割断东西",
+  "pinyin": "feng1 li4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "光滑",
+  "definition": "表面平整细腻，摸着不拉手",
+  "pinyin": "guang1 hua2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "浓密",
+  "definition": "又多又稠，挨得很紧",
+  "pinyin": "nong2 mi4",
+  "hint": [
+   "形容茂盛的头发或树叶"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "稀疏",
+  "definition": "又少又散，隔得很开",
+  "pinyin": "xi1 shu1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "浑浊",
+  "definition": "水不清，混着泥沙看不透",
+  "pinyin": "hun2 zhuo2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "鲜艳",
+  "definition": "颜色明亮好看，很醒目",
+  "pinyin": "xian1 yan4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "暗淡",
+  "definition": "颜色或光线发灰，不明不亮",
+  "pinyin": "an4 dan4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "宽广",
+  "definition": "面积大，范围辽远",
+  "pinyin": "kuan1 guang3",
+  "hint": [
+   "常用来形容草原、胸怀"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "巍峨",
+  "definition": "山或高楼又高又大，很雄伟",
+  "pinyin": "wei1 e2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "葱郁",
+  "definition": "草木青翠繁密，生机盎然",
+  "pinyin": "cong1 yu4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "绚丽",
+  "definition": "色彩灿烂耀眼，非常好看",
+  "pinyin": "xuan4 li4",
+  "hint": [
+   "形容晚霞和烟花"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "隐约",
+  "definition": "看得不清楚、听得不真切的样子",
+  "pinyin": "yin3 yue1",
+  "hint": []
+ },
+ {
+  "question": "水泄??",
+  "answer": "不通",
+  "definition": "形容拥挤或包围得非常严密",
+  "pinyin": "bu4 tong1",
+  "hint": [
+   "连一滴水都漏得出去才怪"
+  ]
+ },
+ {
+  "question": "银装??",
+  "answer": "素裹",
+  "definition": "形容大雪后遍地洁白的景象",
+  "pinyin": "su4 guo3",
+  "hint": []
+ },
+ {
+  "question": "碧波??",
+  "answer": "荡漾",
+  "definition": "水面一起一伏轻轻波动的样子",
+  "pinyin": "dang4 yang4",
+  "hint": [
+   "微风吹过湖面时的景象"
+  ]
+ },
+ {
+  "question": "群山??",
+  "answer": "连绵",
+  "definition": "山脉、雨雪等接续不断",
+  "pinyin": "lian2 mian2",
+  "hint": []
+ },
+ {
+  "question": "郁郁??",
+  "answer": "葱葱",
+  "definition": "形容草木苍翠茂盛的样子",
+  "pinyin": "cong1 cong1",
+  "hint": [
+   "后两字相同"
+  ]
+ },
+ {
+  "question": "鸟语??",
+  "answer": "花香",
+  "definition": "形容春天美好宜人的景致",
+  "pinyin": "hua1 xiang1",
+  "hint": []
+ },
+ {
+  "question": "风和??",
+  "answer": "日丽",
+  "definition": "形容天气晴好、微风和暖",
+  "pinyin": "ri4 li4",
+  "hint": []
+ }
+]

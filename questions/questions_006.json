@@ -1,0 +1,381 @@
+[
+ {
+  "question": "??",
+  "answer": "知识",
+  "definition": "从学习和实践中得来的道理与经验",
+  "pinyin": "zhi1 shi5",
+  "hint": [
+   "书本里装的就是这个"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "智慧",
+  "definition": "分析判断、解决问题的高明能力",
+  "pinyin": "zhi4 hui4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "道理",
+  "definition": "事物的规律，或做人处事的准则",
+  "pinyin": "dao4 li3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "疑问",
+  "definition": "心里不明白、想弄清楚的地方",
+  "pinyin": "yi2 wen4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "答案",
+  "definition": "对问题给出的解决结果",
+  "pinyin": "da2 an4",
+  "hint": [
+   "试卷末尾对照的那一栏"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "错误",
+  "definition": "不正确的做法或说法",
+  "pinyin": "cuo4 wu4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "进步",
+  "definition": "比原来更好，向前发展",
+  "pinyin": "jin4 bu4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "退步",
+  "definition": "比原来变差，向后倒",
+  "pinyin": "tui4 bu4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "努力",
+  "definition": "拿出全部精神去做，肯下劲",
+  "pinyin": "nu3 li4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "勤奋",
+  "definition": "肯用功、不偷懒地做事学习",
+  "pinyin": "qin2 fen4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "偷懒",
+  "definition": "找借口不肯出力，图省事",
+  "pinyin": "tou1 lan3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "复习",
+  "definition": "把学过的内容再温一遍",
+  "pinyin": "fu4 xi2",
+  "hint": [
+   "考试前一晚最忙的事"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "预习",
+  "definition": "上课前先把要学的看一遍",
+  "pinyin": "yu4 xi2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "背诵",
+  "definition": "不看书本，凭记忆把文字念出来",
+  "pinyin": "bei4 song4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "朗读",
+  "definition": "清晰而响亮地把文字念出来",
+  "pinyin": "lang3 du2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "抄写",
+  "definition": "照着原文一字一字地誊",
+  "pinyin": "chao1 xie3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "作业",
+  "definition": "老师布置、课后要完成的功课",
+  "pinyin": "zuo4 ye4",
+  "hint": [
+   "放学回家最想拖到最后做的东西"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "考试",
+  "definition": "用题目检查学习成果的活动",
+  "pinyin": "kao3 shi4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "成绩",
+  "definition": "工作或学习取得的收获与分数",
+  "pinyin": "cheng2 ji4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "奖励",
+  "definition": "对做得好的人给予表扬和好处",
+  "pinyin": "jiang3 li4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "惩罚",
+  "definition": "对犯错的人加以处治，使其吃苦头",
+  "pinyin": "cheng2 fa2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "纪律",
+  "definition": "大家都要遵守的行为规矩",
+  "pinyin": "ji4 lv4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "规则",
+  "definition": "做事或游戏必须遵循的条条框框",
+  "pinyin": "gui1 ze2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "习惯",
+  "definition": "长期养成、不易改变的行为方式",
+  "pinyin": "xi2 guan4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "毅力",
+  "definition": "坚持到底、不轻易放弃的意志",
+  "pinyin": "yi4 li4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "耐性",
+  "definition": "遇事沉得住气、不急不躁的脾气",
+  "pinyin": "nai4 xing4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "信心",
+  "definition": "认定事情能办成的那份把握",
+  "pinyin": "xin4 xin1",
+  "hint": [
+   "拍胸脯说'没问题'时靠的就是它"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "梦想",
+  "definition": "心里盼望将来能实现的美好愿景",
+  "pinyin": "meng4 xiang3",
+  "hint": [
+   "长大后要当什么，就是这个"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "目标",
+  "definition": "想要达到的方向或结果",
+  "pinyin": "mu4 biao1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "计划",
+  "definition": "事先安排好的做事步骤",
+  "pinyin": "ji4 hua4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "责任",
+  "definition": "分内应当承担的事和义务",
+  "pinyin": "ze2 ren4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "义务",
+  "definition": "按道理应尽、不计报酬要做的事",
+  "pinyin": "yi4 wu4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "友谊",
+  "definition": "伙伴之间真诚亲密的情分",
+  "pinyin": "you3 yi4",
+  "hint": [
+   "好伙伴之间那份珍贵的感情"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "团结",
+  "definition": "大家心往一处想、劲往一处使",
+  "pinyin": "tuan2 jie2",
+  "hint": [
+   "一根筷子易折，一把就难",
+   "众人拾柴火焰高说的就是它"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "合作",
+  "definition": "几个人共同出力完成一件事",
+  "pinyin": "he2 zuo4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "竞争",
+  "definition": "为了取胜而互相比拼",
+  "pinyin": "jing4 zheng1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "帮助",
+  "definition": "出力替别人分担、解决困难",
+  "pinyin": "bang1 zhu4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "关怀",
+  "definition": "留心照顾、体贴他人的处境",
+  "pinyin": "guan1 huai2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "感恩",
+  "definition": "对别人给的好处心怀报答之意",
+  "pinyin": "gan3 en1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "宽恕",
+  "definition": "原谅别人的过失，不再追究",
+  "pinyin": "kuan1 shu4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "尊敬",
+  "definition": "对长辈或有德之人恭谨而重视",
+  "pinyin": "zun1 jing4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "礼貌",
+  "definition": "待人接物时讲究的规矩和态度",
+  "pinyin": "li3 mao4",
+  "hint": [
+   "见面问好、道谢都属于这个"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "诚恳",
+  "definition": "态度真挚，一点不虚假",
+  "pinyin": "cheng2 ken3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "虚伪",
+  "definition": "表里不一，装出假样子骗人",
+  "pinyin": "xu1 wei3",
+  "hint": []
+ },
+ {
+  "question": "废寝忘??",
+  "answer": "忘餐",
+  "definition": "顾不上睡觉吃饭，形容异常勤勉",
+  "pinyin": "wang4 can1",
+  "hint": [
+   "和'废寝'搭配，指顾不上吃喝"
+  ]
+ },
+ {
+  "question": "循序??",
+  "answer": "渐进",
+  "definition": "按照次序一步一步向前推移",
+  "pinyin": "jian4 jin4",
+  "hint": [
+   "和'循序'搭配"
+  ]
+ },
+ {
+  "question": "一丝??",
+  "answer": "不苟",
+  "definition": "做事认真细致，连一点也很讲究",
+  "pinyin": "bu4 gou3",
+  "hint": [
+   "和'一丝'搭配"
+  ]
+ },
+ {
+  "question": "锲而??",
+  "answer": "不舍",
+  "definition": "比喻做事有恒心、坚持到底毫无松劲",
+  "pinyin": "bu4 she3",
+  "hint": [
+   "和'锲而'搭配"
+  ]
+ },
+ {
+  "question": "温故??",
+  "answer": "知新",
+  "definition": "温习旧的内容，从中领会出没学过的道理",
+  "pinyin": "zhi1 xin1",
+  "hint": [
+   "和'温故'搭配"
+  ]
+ },
+ {
+  "question": "精益??",
+  "answer": "求精",
+  "definition": "已经很好还要力争更上一层楼",
+  "pinyin": "qiu2 jing1",
+  "hint": []
+ }
+]

@@ -1,0 +1,23 @@
+.DS_Store
+*.log
+
+# Generated Android / Gradle outputs
+build/
+.gradle/
+app/build/
+app/src/embed/assets/
+app/src/embed/jniLibs/
+
+# Local dependency cache used by native/android/build_libhccr_android.sh
+native/android/.deps/
+
+# Local editor files
+.idea/
+.vscode/
+*.swp
+
+# Do not add training/data workspaces to this repo
+training/
+offline-HCCR/
+recognition/venv/
+*.zip

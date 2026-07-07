@@ -1,0 +1,372 @@
+[
+ {
+  "question": "??",
+  "answer": "宽容",
+  "definition": "心胸开阔，能原谅别人的过错",
+  "pinyin": "kuan1 rong2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "耐心",
+  "definition": "不急躁，能沉住气慢慢做",
+  "pinyin": "nai4 xin1",
+  "hint": [
+   "钓鱼的人最需要这个"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "细心",
+  "definition": "做事认真周到，不马虎",
+  "pinyin": "xi4 xin1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "自信",
+  "definition": "对本身能力有把握，遇事不怯场",
+  "pinyin": "zi4 xin4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "乐观",
+  "definition": "遇事往好处想，心态积极",
+  "pinyin": "le4 guan1",
+  "hint": [
+   "半杯水也能笑着看的人"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "悲观",
+  "definition": "遇事往坏处想，缺乏信心",
+  "pinyin": "bei1 guan1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "机灵",
+  "definition": "头脑活络，反应又快又巧",
+  "pinyin": "ji1 ling2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "笨拙",
+  "definition": "手脚不灵活，做事不巧妙",
+  "pinyin": "ben4 zhuo1",
+  "hint": [
+   "和'灵巧'唱反调"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "机智",
+  "definition": "遇事能灵活应变，急中生出好办法",
+  "pinyin": "ji1 zhi4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "顽皮",
+  "definition": "小孩子好动爱闹，爱捣蛋",
+  "pinyin": "wan2 pi2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "调皮",
+  "definition": "爱闹爱玩，不太听话",
+  "pinyin": "tiao2 pi2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "老实",
+  "definition": "为人本分，不耍花招",
+  "pinyin": "lao3 shi2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "大方",
+  "definition": "举止自然不拘束，或用钱不小气",
+  "pinyin": "da4 fang1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "小气",
+  "definition": "舍不得花钱或分享，心眼窄",
+  "pinyin": "xiao3 qi4",
+  "hint": [
+   "铁公鸡一毛不拔的性格"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "羞涩",
+  "definition": "怕见生人，脸红不好意思",
+  "pinyin": "xiu1 se4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "温和",
+  "definition": "性情或气候不冷不热、让人舒服",
+  "pinyin": "wen1 he2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "大胆",
+  "definition": "有勇气，敢做敢为不畏缩",
+  "pinyin": "da4 dan3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "谨慎",
+  "definition": "小心周密，行事不冒失",
+  "pinyin": "jin3 shen4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "鲁莽",
+  "definition": "做事不加考虑，冒冒失失",
+  "pinyin": "lu3 mang3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "急躁",
+  "definition": "性子很快，沉不住气",
+  "pinyin": "ji2 zao4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "温顺",
+  "definition": "性情柔和，很听话不倔强",
+  "pinyin": "wen1 shun4",
+  "hint": [
+   "形容小绵羊的脾气"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "凶猛",
+  "definition": "气势很大很厉害，令人害怕",
+  "pinyin": "xiong1 meng3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "威武",
+  "definition": "气势雄壮，有力量令人敬畏",
+  "pinyin": "wei1 wu3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "娇气",
+  "definition": "怕苦怕累，经不起磨练",
+  "pinyin": "jiao1 qi4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "坚强",
+  "definition": "意志刚硬，遇到困难不倒下",
+  "pinyin": "jian1 qiang2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "软弱",
+  "definition": "缺乏力量或勇气，容易屈服",
+  "pinyin": "ruan3 ruo4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "刚毅",
+  "definition": "性格坚定果断，不轻易动摇",
+  "pinyin": "gang1 yi4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "文静",
+  "definition": "性情温和，举止安稳不吵闹",
+  "pinyin": "wen2 jing4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "开朗",
+  "definition": "性格爽快，心里想得通透",
+  "pinyin": "kai1 lang3",
+  "hint": [
+   "总是笑呵呵，不爱钻牛角尖"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "沉默",
+  "definition": "不说话，安安静静的",
+  "pinyin": "chen2 mo4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "健谈",
+  "definition": "很会说话，能滔滔不绝地聊",
+  "pinyin": "jian4 tan2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "埋怨",
+  "definition": "因为不满而责怪别人",
+  "pinyin": "man2 yuan4",
+  "hint": [
+   "第一个字不读 mai2"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "机敏",
+  "definition": "对情况觉察得又快又准",
+  "pinyin": "ji1 min3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "迟钝",
+  "definition": "反应慢，脑子转不过弯",
+  "pinyin": "chi2 dun4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "傲慢",
+  "definition": "看不起人，态度高高在上",
+  "pinyin": "ao4 man4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "亲切",
+  "definition": "待人和气，让人觉得温暖",
+  "pinyin": "qin1 qie4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "冷漠",
+  "definition": "对人对事毫不关心，态度淡淡的",
+  "pinyin": "leng3 mo4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "热心",
+  "definition": "乐于帮助别人，肯出力",
+  "pinyin": "re4 xin1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "体贴",
+  "definition": "细心地照顾、明白别人的心思",
+  "pinyin": "ti3 tie1",
+  "hint": [
+   "能想到你还没说出口的需要"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "刻苦",
+  "definition": "肯吃辛劳，努力用功",
+  "pinyin": "ke4 ku3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "踏实",
+  "definition": "做事稳当认真，或心里安稳",
+  "pinyin": "ta1 shi2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "浮躁",
+  "definition": "心气不定，静不下心",
+  "pinyin": "fu2 zao4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "机警",
+  "definition": "对情况觉察敏锐，戒备心高",
+  "pinyin": "ji1 jing3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "憨厚",
+  "definition": "老实忠诚，不精于算计",
+  "pinyin": "han1 hou4",
+  "hint": []
+ },
+ {
+  "question": "生机??",
+  "answer": "勃勃",
+  "definition": "形容生命力旺盛、充满活力的样子",
+  "pinyin": "bo2 bo2",
+  "hint": [
+   "两个字相同，形容春天的草木"
+  ]
+ },
+ {
+  "question": "眉开??",
+  "answer": "眼笑",
+  "definition": "满脸都是高兴的神情",
+  "pinyin": "yan3 xiao4",
+  "hint": []
+ },
+ {
+  "question": "废寝??",
+  "answer": "忘食",
+  "definition": "顾不上睡觉吃饭，形容非常专心努力",
+  "pinyin": "wang4 shi2",
+  "hint": []
+ },
+ {
+  "question": "专心??",
+  "answer": "致志",
+  "definition": "一心一意，把精神都集中起来",
+  "pinyin": "zhi4 zhi4",
+  "hint": []
+ },
+ {
+  "question": "视而??",
+  "answer": "无睹",
+  "definition": "看见了却当作没看见，不理会",
+  "pinyin": "wu2 du3",
+  "hint": [
+   "前面两字是'视''而'"
+  ]
+ },
+ {
+  "question": "津津??",
+  "answer": "有味",
+  "definition": "形容吃得香，或做事、听讲很感兴趣",
+  "pinyin": "you3 wei4",
+  "hint": []
+ }
+]

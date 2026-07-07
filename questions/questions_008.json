@@ -1,0 +1,382 @@
+[
+ {
+  "question": "??",
+  "answer": "珍贵",
+  "definition": "价值高、很难得，值得爱惜",
+  "pinyin": "zhen1 gui4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "普通",
+  "definition": "平平常常，没有特别之处",
+  "pinyin": "pu3 tong1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "奇特",
+  "definition": "跟寻常的很不一样，令人称绝",
+  "pinyin": "qi2 te4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "熟悉",
+  "definition": "对某人某事知道得很清楚",
+  "pinyin": "shu2 xi1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "陌生",
+  "definition": "从没接触过，一点也不认识",
+  "pinyin": "mo4 sheng1",
+  "hint": [
+   "第一天转学时对同学的感觉"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "危险",
+  "definition": "有可能受到伤害的处境",
+  "pinyin": "wei1 xian3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "安全",
+  "definition": "没有威胁，不会受伤害",
+  "pinyin": "an1 quan2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "复杂",
+  "definition": "头绪多、关系乱，不容易弄清",
+  "pinyin": "fu4 za2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "简单",
+  "definition": "不繁琐，很容易懂或做",
+  "pinyin": "jian3 dan1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "重要",
+  "definition": "作用大、地位高，不可忽视",
+  "pinyin": "zhong4 yao4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "紧急",
+  "definition": "情况危迫，必须马上处理",
+  "pinyin": "jin3 ji2",
+  "hint": [
+   "拨打119时的情况"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "从容",
+  "definition": "不慌不忙，镇定而有余地",
+  "pinyin": "cong2 rong2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "匆忙",
+  "definition": "急急促促，没有余裕从容做事",
+  "pinyin": "cong1 mang2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "顺利",
+  "definition": "事情进行得很畅快，没有阻碍",
+  "pinyin": "shun4 li4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "曲折",
+  "definition": "事情经过许多波澜起伏，不平直",
+  "pinyin": "qu1 zhe2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "崭露",
+  "definition": "才能刚刚显现出来，被人看见",
+  "pinyin": "zhan3 lu4",
+  "hint": [
+   "和'头角'常连用"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "神秘",
+  "definition": "高深难测，让人猜不透",
+  "pinyin": "shen2 mi4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "模糊",
+  "definition": "看不清、分不明，界限不清楚",
+  "pinyin": "mo2 hu5",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "清晰",
+  "definition": "轮廓分明，看得或听得很明白",
+  "pinyin": "qing1 xi1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "巨大",
+  "definition": "体积或数量非常之多、之高",
+  "pinyin": "ju4 da4",
+  "hint": [
+   "形容一头蓝鲸的身躯"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "微小",
+  "definition": "非常细，几乎看不出来",
+  "pinyin": "wei1 xiao3",
+  "hint": [
+   "形容一粒灰尘的尺寸"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "充足",
+  "definition": "数量够多，能应付所需而有余",
+  "pinyin": "chong1 zu2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "缺乏",
+  "definition": "该有的东西不够或没有",
+  "pinyin": "que1 fa2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "丰富",
+  "definition": "种类多、数量大，很充实",
+  "pinyin": "feng1 fu4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "贫穷",
+  "definition": "缺钱少物，生活困难",
+  "pinyin": "pin2 qiong2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "富裕",
+  "definition": "钱财充足，生活宽绰",
+  "pinyin": "fu4 yu4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "熟练",
+  "definition": "做得多了，又快又好不生疏",
+  "pinyin": "shu2 lian4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "生疏",
+  "definition": "很久不做，手法变得不熟",
+  "pinyin": "sheng1 shu1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "灵活",
+  "definition": "变通得快，不呆板",
+  "pinyin": "ling2 huo2",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "呆板",
+  "definition": "死守规矩，一点不会变通",
+  "pinyin": "dai1 ban3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "英俊",
+  "definition": "相貌清秀、气度不凡",
+  "pinyin": "ying1 jun4",
+  "hint": [
+   "常用来夸年轻男子好看"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "威严",
+  "definition": "有气势又庄重，令人心生敬畏",
+  "pinyin": "wei1 yan2",
+  "hint": [
+   "形容包公升堂时的气派"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "慈祥",
+  "definition": "老年人和善可亲的神态",
+  "pinyin": "ci2 xiang2",
+  "hint": [
+   "形容奶奶脸上的笑"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "淘气",
+  "definition": "小孩顽皮好动，爱惹事",
+  "pinyin": "tao2 qi4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "机巧",
+  "definition": "心思灵敏、手法精妙",
+  "pinyin": "ji1 qiao3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "沉稳",
+  "definition": "举止端重，不轻浮不慌张",
+  "pinyin": "chen2 wen3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "浮夸",
+  "definition": "说话做事言过其实，不踏实",
+  "pinyin": "fu2 kua1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "端庄",
+  "definition": "举止大方稳重，神态正派",
+  "pinyin": "duan1 zhuang1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "洒脱",
+  "definition": "举止自然不拘束，很有气度",
+  "pinyin": "sa3 tuo1",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "拘谨",
+  "definition": "过分小心、放不开，很不自在",
+  "pinyin": "ju1 jin3",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "圆满",
+  "definition": "十分完美、没有缺欠",
+  "pinyin": "yuan2 man3",
+  "hint": [
+   "会议或结局都可以这么形容"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "遗憾",
+  "definition": "因为不圆满而感到惋惜",
+  "pinyin": "yi2 han4",
+  "hint": []
+ },
+ {
+  "question": "??",
+  "answer": "惋惜",
+  "definition": "对不如意的事感到心疼、可叹",
+  "pinyin": "wan3 xi1",
+  "hint": [
+   "为好东西白白损失而心疼"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "钦佩",
+  "definition": "对人的品德才能十分敬重",
+  "pinyin": "qin1 pei4",
+  "hint": []
+ },
+ {
+  "question": "举世??",
+  "answer": "闻名",
+  "definition": "全世界都晓得，形容极其有声望",
+  "pinyin": "wen2 ming2",
+  "hint": [
+   "和'举世'搭配"
+  ]
+ },
+ {
+  "question": "与众??",
+  "answer": "不同",
+  "definition": "跟大家很有差别，另有一番特色",
+  "pinyin": "bu4 tong2",
+  "hint": [
+   "和'与众'搭配"
+  ]
+ },
+ {
+  "question": "独一??",
+  "answer": "无二",
+  "definition": "只有一个，没有第两个，极为特别",
+  "pinyin": "wu2 er4",
+  "hint": [
+   "和'独一'搭配"
+  ]
+ },
+ {
+  "question": "十全??",
+  "answer": "十美",
+  "definition": "各方面都完好，一点缺点也没有",
+  "pinyin": "shi2 mei3",
+  "hint": [
+   "前面是'全'字打头的一对数字词"
+  ]
+ },
+ {
+  "question": "名副??",
+  "answer": "其实",
+  "definition": "名声或名称跟真正情况完全相符",
+  "pinyin": "qi2 shi2",
+  "hint": [
+   "和'名副'搭配"
+  ]
+ },
+ {
+  "question": "??",
+  "answer": "出众",
+  "definition": "才能相貌超过一般人，十分显眼",
+  "pinyin": "chu1 zhong4",
+  "hint": []
+ }
+]
